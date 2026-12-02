@@ -1,0 +1,34 @@
+[
+ {
+  "archivo": "data/wb_EN.GHG.CO2.PC.CE.AR5.json",
+  "url": "https://api.worldbank.org/v2/country/ARG;BOL;BRA;CHL;COL;CRI;DOM;ECU;GTM;HND;MEX;NIC;PAN;PER;PRY;SLV;URY/indicator/EN.GHG.CO2.PC.CE.AR5?format=json&date=1995:2023&per_page=20000",
+  "metodo": "GET",
+  "consulta": null,
+  "descargado": "2026-12-02T10:00:53",
+  "sha256": "6c6e8595736fe98a145011246d799a5d73b8f3b03e72dda26da0754c8e4ed6da"
+ },
+ {
+  "archivo": "data/wb_NE.CON.PRVT.PC.KD.json",
+  "url": "https://api.worldbank.org/v2/country/ARG;BOL;BRA;CHL;COL;CRI;DOM;ECU;GTM;HND;MEX;NIC;PAN;PER;PRY;SLV;URY/indicator/NE.CON.PRVT.PC.KD?format=json&date=1995:2023&per_page=20000",
+  "metodo": "GET",
+  "consulta": null,
+  "descargado": "2026-12-02T10:01:09",
+  "sha256": "f99a9dfb6a8fdf0cdd4f3c9450b830a3f3e15cedd466fed044c78f5f708be2da"
+ },
+ {
+  "archivo": "data/wb_SP.URB.TOTL.IN.ZS.json",
+  "url": "https://api.worldbank.org/v2/country/ARG;BOL;BRA;CHL;COL;CRI;DOM;ECU;GTM;HND;MEX;NIC;PAN;PER;PRY;SLV;URY/indicator/SP.URB.TOTL.IN.ZS?format=json&date=1995:2023&per_page=20000",
+  "metodo": "GET",
+  "consulta": null,
+  "descargado": "2026-12-02T10:01:30",
+  "sha256": "13e7cefff91b31666d194d4279941ed9baf0dc32a38f3c0a72e7c840a030bee6"
+ },
+ {
+  "archivo": "data/wb_SP.POP.1564.TO.ZS.json",
+  "url": "https://api.worldbank.org/v2/country/ARG;BOL;BRA;CHL;COL;CRI;DOM;ECU;GTM;HND;MEX;NIC;PAN;PER;PRY;SLV;URY/indicator/SP.POP.1564.TO.ZS?format=json&date=1995:2023&per_page=20000",
+  "metodo": "GET",
+  "consulta": null,
+  "descargado": "2026-12-02T10:02:07",
+  "sha256": "3a4e58435c648f2fb4c285d67f1ff640050c7dc3759451482dfc37cd4319920d"
+ }
+]

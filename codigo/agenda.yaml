@@ -25,3 +25,33 @@
   literatura: economic complexity index growth prediction
   fecha: '2026-11-26'
   informe: https://bryan-roman-ai.github.io/laboratorio-datos/eci-crecimiento-ecuador/
+- id: huella-urbana-generacional
+  estado: hecho
+  titulo: Huella de carbono, urbanización y consumo en América Latina (modelo STIRPAT)
+  pregunta: ¿Qué pesa más en las emisiones per cápita de la región, la urbanización,
+    el consumo de los hogares o la estructura generacional?
+  receta: fe_panel
+  params:
+    y: EN.GHG.CO2.PC.CE.AR5
+    x:
+    - NE.CON.PRVT.PC.KD
+    - SP.URB.TOTL.IN.ZS
+    - SP.POP.1564.TO.ZS
+    log:
+    - EN.GHG.CO2.PC.CE.AR5
+    - NE.CON.PRVT.PC.KD
+    y0: 1995
+    y1: 2023
+    labels:
+      EN.GHG.CO2.PC.CE.AR5: emisiones de CO2 per cápita
+      NE.CON.PRVT.PC.KD: consumo de los hogares per cápita
+      SP.URB.TOTL.IN.ZS: población urbana (% del total)
+      SP.POP.1564.TO.ZS: población en edad de trabajar (15-64, %)
+    titulo_grafico: Qué se asocia con más CO2 per cápita en LATAM
+    subtitulo_grafico: Panel 17 países con efectos fijos de país y año; coeficientes
+      con IC 95%
+    limitaciones:
+    - La huella ecológica completa (Global Footprint Network) requiere licencia; aquí
+      se usa CO2 per cápita como huella de carbono.
+  literatura: STIRPAT urbanization consumption emissions Latin America
+  fecha: '2026-12-02'
