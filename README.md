@@ -11,3 +11,5 @@ Bryan Román · Economista (UTPL), Magíster en Transformación Digital (UNIR) �
 - [Huella de carbono, urbanización y consumo en América Latina (modelo STIRPAT)](huella-urbana-generacional/) — ¿Qué pesa más en las emisiones per cápita de la región, la urbanización, el consumo de los hogares o la estructura generacional?
 
 Aviso: análisis personal con fines educativos; no es asesoría financiera ni opinión de ninguna institución.
+
+¿Necesitas un análisis o un reporte así para tu negocio? [Reportes, flujo de caja y plantillas para pymes](https://bryan-roman-ai.github.io/servicios/)

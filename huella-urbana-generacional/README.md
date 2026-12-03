@@ -56,3 +56,5 @@ Referencias encontradas en Crossref por tema (metadatos reales con DOI; listadas
 | `data/wb_SP.POP.1564.TO.ZS.json` | https://api.worldbank.org/v2/country/ARG;BOL;BRA;CHL;COL;CRI;DOM;ECU;GTM;HND;MEX;NIC;PAN;PER;PRY;SLV;URY/indicator/SP.PO | 2026-12-02T10:02:07 | `3a4e58435c648f2f…` |
 
 Para repetirlo: `pip install -r requirements.txt && python codigo/correr.py huella-urbana-generacional`
+
+¿Necesitas un análisis o un reporte así para tu negocio? [Reportes, flujo de caja y plantillas para pymes](https://bryan-roman-ai.github.io/servicios/)

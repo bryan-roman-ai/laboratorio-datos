@@ -55,3 +55,5 @@ Referencias encontradas en Crossref por tema (metadatos reales con DOI; listadas
 | `data/wb_NY.GDP.PCAP.KD_2023.json` | https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?format=json&date=2023&per_page=400 | 2026-11-26T18:08:34 | `29babdb00b984719…` |
 
 Para repetirlo: `pip install -r requirements.txt && python codigo/correr.py eci-crecimiento-ecuador`
+
+¿Necesitas un análisis o un reporte así para tu negocio? [Reportes, flujo de caja y plantillas para pymes](https://bryan-roman-ai.github.io/servicios/)

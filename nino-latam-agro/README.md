@@ -58,3 +58,5 @@ Referencias encontradas en Crossref por tema (metadatos reales con DOI; listadas
 | `data/wb_NY.GDP.MKTP.KD.ZG.json` | https://api.worldbank.org/v2/country/ARG;BOL;BRA;CHL;COL;CRI;DOM;ECU;GTM;HND;MEX;NIC;PAN;PER;PRY;SLV;URY;WLD/indicator/N | 2026-11-26T18:03:02 | `1ec221bae6e966fc…` |
 
 Para repetirlo: `pip install -r requirements.txt && python codigo/correr.py nino-latam-agro`
+
+¿Necesitas un análisis o un reporte así para tu negocio? [Reportes, flujo de caja y plantillas para pymes](https://bryan-roman-ai.github.io/servicios/)
