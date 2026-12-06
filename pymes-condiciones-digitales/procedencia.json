@@ -1,0 +1,34 @@
+[
+ {
+  "archivo": "data/wb_IT.NET.USER.ZS.json",
+  "url": "https://api.worldbank.org/v2/country/ARG;BOL;BRA;CHL;COL;CRI;DOM;ECU;GTM;HND;MEX;NIC;PAN;PER;PRY;SLV;URY;USA;ESP/indicator/IT.NET.USER.ZS?format=json&date=2010:2024&per_page=20000",
+  "metodo": "GET",
+  "consulta": null,
+  "descargado": "2026-12-06T18:00:06",
+  "sha256": "8105c4b29ea32a423213e66caf0f870af74c726a382c01f4943cf3b656d34b0d"
+ },
+ {
+  "archivo": "data/wb_IT.NET.BBND.P2.json",
+  "url": "https://api.worldbank.org/v2/country/ARG;BOL;BRA;CHL;COL;CRI;DOM;ECU;GTM;HND;MEX;NIC;PAN;PER;PRY;SLV;URY;USA;ESP/indicator/IT.NET.BBND.P2?format=json&date=2010:2024&per_page=20000",
+  "metodo": "GET",
+  "consulta": null,
+  "descargado": "2026-12-06T18:00:07",
+  "sha256": "0a153ddb9bc68c8e64ee06c62c7af034887621ef1087b4e88fdc6134614cd0d0"
+ },
+ {
+  "archivo": "data/wb_IC.BUS.NDNS.ZS.json",
+  "url": "https://api.worldbank.org/v2/country/ARG;BOL;BRA;CHL;COL;CRI;DOM;ECU;GTM;HND;MEX;NIC;PAN;PER;PRY;SLV;URY;USA;ESP/indicator/IC.BUS.NDNS.ZS?format=json&date=2010:2024&per_page=20000",
+  "metodo": "GET",
+  "consulta": null,
+  "descargado": "2026-12-06T18:00:07",
+  "sha256": "08f3a869f79066341d30ac30ac87da03bebb738fd60d9797a19dc898f5da4631"
+ },
+ {
+  "archivo": "data/wb_FS.AST.PRVT.GD.ZS.json",
+  "url": "https://api.worldbank.org/v2/country/ARG;BOL;BRA;CHL;COL;CRI;DOM;ECU;GTM;HND;MEX;NIC;PAN;PER;PRY;SLV;URY;USA;ESP/indicator/FS.AST.PRVT.GD.ZS?format=json&date=2010:2024&per_page=20000",
+  "metodo": "GET",
+  "consulta": null,
+  "descargado": "2026-12-06T18:00:08",
+  "sha256": "e3a531614d049e475e898e66290c6757a662dbd93a307626ed6091104a893f7d"
+ }
+]

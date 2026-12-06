@@ -55,3 +55,27 @@
       se usa CO2 per cápita como huella de carbono.
   literatura: STIRPAT urbanization consumption emissions Latin America
   fecha: '2026-12-02'
+  informe: https://bryan-roman-ai.github.io/laboratorio-datos/huella-urbana-generacional/
+- id: pymes-condiciones-digitales
+  estado: hecho
+  titulo: Condiciones para que las pymes de Ecuador usen IA, frente a la región
+  pregunta: ¿Cómo está Ecuador en uso de internet, banda ancha, creación de empresas
+    y crédito al sector privado frente a LATAM, EE. UU. y España?
+  receta: compare
+  params:
+    indicators:
+    - IT.NET.USER.ZS
+    - IT.NET.BBND.P2
+    - IC.BUS.NDNS.ZS
+    - FS.AST.PRVT.GD.ZS
+    labels:
+      IT.NET.USER.ZS: personas que usan internet (%)
+      IT.NET.BBND.P2: suscripciones de banda ancha fija por 100 personas
+      IC.BUS.NDNS.ZS: nuevas empresas registradas por 1.000 personas de 15-64
+      FS.AST.PRVT.GD.ZS: crédito interno al sector privado (% del PIB)
+    titulo_grafico: Uso de internet en América Latina
+    limitaciones:
+    - No existe una encuesta oficial y pública de uso de IA en pymes de Ecuador; se
+      miden condiciones habilitantes.
+  literatura: artificial intelligence adoption SMEs Latin America
+  fecha: '2026-12-06'

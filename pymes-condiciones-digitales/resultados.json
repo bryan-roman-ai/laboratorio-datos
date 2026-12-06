@@ -1,0 +1,78 @@
+{
+ "hallazgos": [
+  "personas que usan internet (%): Ecuador 77,17 en 2024 (puesto 14 de 19 países de LATAM, EE. UU. y España; mediana latinoamericana 81,58); en 2010 era 29,03.",
+  "suscripciones de banda ancha fija por 100 personas: Ecuador 17,25 en 2024 (puesto 10 de 19 países de LATAM, EE. UU. y España; mediana latinoamericana 17,22); en 2010 era 1,47.",
+  "nuevas empresas registradas por 1.000 personas de 15-64: Ecuador 1,59 en 2024 (puesto 10 de 17 países de LATAM, EE. UU. y España; mediana latinoamericana 1,67); en 2010 era 0,58.",
+  "crédito interno al sector privado (% del PIB): Ecuador 56,58 en 2024 (puesto 10 de 19 países de LATAM, EE. UU. y España; mediana latinoamericana 51,23); en 2010 era 27,08."
+ ],
+ "checks": [
+  {
+   "nombre": "cobertura IT.NET.USER.ZS",
+   "ok": true,
+   "detalle": "19 países"
+  },
+  {
+   "nombre": "cobertura IT.NET.BBND.P2",
+   "ok": true,
+   "detalle": "19 países"
+  },
+  {
+   "nombre": "cobertura IC.BUS.NDNS.ZS",
+   "ok": true,
+   "detalle": "17 países"
+  },
+  {
+   "nombre": "cobertura FS.AST.PRVT.GD.ZS",
+   "ok": true,
+   "detalle": "19 países"
+  }
+ ],
+ "cifras": {},
+ "metodo": "Último dato disponible por país y primer dato del periodo; ranking descendente.",
+ "limitaciones": [
+  "No existe una encuesta oficial y pública de uso de IA en pymes de Ecuador; se miden condiciones habilitantes.",
+  "Años de último dato distintos entre países (se indican)."
+ ],
+ "literatura": [
+  {
+   "titulo": "WITHDRAWN: Usage and adoption of artificial intelligence in SMEs",
+   "doi": "10.1016/j.matpr.2021.01.595",
+   "anio": 2021,
+   "revista": "Materials Today: Proceedings",
+   "citas": 31,
+   "autores": "Kumar, Kalse"
+  },
+  {
+   "titulo": "A systematic review on organizational adoption and performance constructs related to artificial intelligence in SMEs",
+   "doi": "10.1007/s44163-026-01460-4",
+   "anio": 2026,
+   "revista": "Discover Artificial Intelligence",
+   "citas": 7,
+   "autores": "Landini, Machado"
+  },
+  {
+   "titulo": "Ecosystem Theory and the Adoption of Artificial Intelligence in SMEs",
+   "doi": "10.34190/icair.4.1.3137",
+   "anio": 2024,
+   "revista": "International Conference on AI Research",
+   "citas": 2,
+   "autores": "Nolan, Zyglidopoulos"
+  },
+  {
+   "titulo": "Artificial Intelligence Adoption in SMEs: Linking Adoption Conditions to Entrepreneurial Competitiveness",
+   "doi": "10.34190/icair.7.1.5694",
+   "anio": 2026,
+   "revista": "International Conference on AI Research",
+   "citas": 0,
+   "autores": "Abdelkader"
+  },
+  {
+   "titulo": "Artificial Intelligence Adoption and Strategic Decision-Making in SMEs",
+   "doi": "10.69760/portuni.26110011",
+   "anio": 2026,
+   "revista": "Porta Universorum",
+   "citas": 0,
+   "autores": "Naghili"
+  }
+ ]
+}
