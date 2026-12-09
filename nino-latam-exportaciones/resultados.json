@@ -1,0 +1,95 @@
+{
+ "hallazgos": [
+  "El índice ONI de NOAA (anomalía de temperatura del Pacífico, la medida oficial de El Niño) marcó 2,73 °C en SON 2026; solo 0 estaciones trimestrales desde 1950 lo igualan o superan.",
+  "En el promedio de 17 países de América Latina (1981-2024, sin 2020) NO hay un efecto regional claro de El Niño sobre el crecimiento de las exportaciones: -0,21 pp por +1 °C (año del evento + siguiente), prueba de permutación p=0,892. El promedio esconde países que se mueven en sentidos opuestos.",
+  "Separando por tipo de comercio, los países con más peso de combustibles en sus exportaciones difieren en 1,02 pp por +1 °C respecto de los demás (p=0,289, no significativo).",
+  "País por país: 4 de 17 muestran un efecto distinto de cero al 10%. Mayor efecto negativo: Panamá (-9,95 pp por +1 °C; p=0,003); mayor positivo: Brasil (8,67 pp; p=0,054).",
+  "Ecuador: -0,17 pp de crecimiento de las exportaciones por cada +1 °C de ONI (IC 95%: -5,30 a 4,95; p=0,947; 43 años), no distinguible de cero con datos anuales."
+ ],
+ "checks": [
+  {
+   "nombre": "reproducción numpy = statsmodels (por país)",
+   "critico": true,
+   "ok": true,
+   "detalle": "máx. diferencia 7.11e-15"
+  },
+  {
+   "nombre": "cobertura: ≥ 12 países con ≥ 25 años",
+   "critico": true,
+   "ok": true,
+   "detalle": "17 países, n mediano 43"
+  },
+  {
+   "nombre": "definición alternativa (ONI máximo del año): mismo signo por país",
+   "critico": false,
+   "ok": true,
+   "detalle": "82% de los países conservan el signo"
+  },
+  {
+   "nombre": "dejar un país fuera: el efecto regional conserva el signo",
+   "critico": false,
+   "ok": false,
+   "detalle": "rango -0,78 a 0,72"
+  },
+  {
+   "nombre": "prueba de permutación del efecto regional (999)",
+   "critico": false,
+   "ok": 0.0,
+   "detalle": "p=0,892"
+  }
+ ],
+ "cifras": {
+  "regional": -0.21049221836724363,
+  "p_perm": 0.892,
+  "dif": 1.0185378097061992
+ },
+ "robusto": 0.0,
+ "metodo": "Variable climática: media anual del ONI de NOAA CPC y su rezago de un año (el efecto se mide como la suma: año del evento + año siguiente); robustez con el máximo anual. Resultado: Exports of goods and services (annual % growth) (NE.EXP.GNFS.KD.ZG). Por país: MCO con crecimiento mundial como control y errores HAC (Newey-West, 2 rezagos). Panel: efectos fijos de país e interacción con el grupo de países con peso alto de combustibles en sus exportaciones (TX.VAL.FUEL.ZS.UN, promedio de los últimos 15 años, corte en la mediana), errores agrupados por año. Prueba de permutación (999 barajas de la secuencia anual del ONI). Robustez: dejar un país fuera.",
+ "limitaciones": [
+  "Asociación, no causalidad: otros choques del mismo año (precios de materias primas) pueden coincidir con El Niño.",
+  "Datos anuales: el efecto dentro del año (temporada de lluvias) se diluye.",
+  "La segmentación por tipo de comercio usa la participación de combustibles en las exportaciones de mercancías."
+ ],
+ "literatura": [
+  {
+   "titulo": "Cod stories: Trade dynamics and duration for Norwegian cod exports",
+   "doi": "10.1016/j.jcomm.2017.12.002",
+   "anio": 2018,
+   "revista": "Journal of Commodity Markets",
+   "citas": 30,
+   "autores": "Asche, Cojocaru, Gaasland"
+  },
+  {
+   "titulo": "Transportation Cost, Fuel Subsidies, and Commodity Prices",
+   "doi": "10.1017/s1474745620000336",
+   "anio": 2020,
+   "revista": "World Trade Review",
+   "citas": 2,
+   "autores": "Fuje"
+  },
+  {
+   "titulo": "The Transmission of Global Commodity Prices to Consumer Prices in a Commodity Import-Dependent Country: Evidence from Morocco",
+   "doi": "10.47743/saeb-2020-0008",
+   "anio": 2020,
+   "revista": "Scientific Annals of Economics and Business",
+   "citas": 2,
+   "autores": "El-Karimi, El-Ghini"
+  },
+  {
+   "titulo": "Quality Trends in Cocoa Commodity Exports and Prices from Indonesia Plantations",
+   "doi": "10.32662/golder.v0i0.2651",
+   "anio": 2023,
+   "revista": "Gorontalo Development Review",
+   "citas": 1,
+   "autores": "Fisabilillah"
+  },
+  {
+   "titulo": "Centralizing Commodity Exports: State Trading, Competitiveness, and Governance Trade-Offs Indonesia’s Palm Oil and Coal Sectors",
+   "doi": "10.66311/3068-9236.02.02.04",
+   "anio": 2025,
+   "revista": "Letters in Economic Research Updates",
+   "citas": 0,
+   "autores": "Judijanto"
+  }
+ ]
+}

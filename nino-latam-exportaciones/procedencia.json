@@ -1,0 +1,34 @@
+[
+ {
+  "archivo": "data/noaa_oni.txt",
+  "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+  "metodo": "GET",
+  "consulta": null,
+  "descargado": "2026-12-09T17:55:40",
+  "sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+ },
+ {
+  "archivo": "data/wb_NE.EXP.GNFS.KD.ZG.json",
+  "url": "https://api.worldbank.org/v2/country/ARG;BOL;BRA;CHL;COL;CRI;DOM;ECU;GTM;HND;MEX;NIC;PAN;PER;PRY;SLV;URY;WLD/indicator/NE.EXP.GNFS.KD.ZG?format=json&date=1980:2024&per_page=20000",
+  "metodo": "GET",
+  "consulta": null,
+  "descargado": "2026-12-09T17:56:30",
+  "sha256": "43acfef0dd9f9d0c02e00e7d10dff6271a1cae2bb3969d075595fac1798249f3"
+ },
+ {
+  "archivo": "data/wb_TX.VAL.FUEL.ZS.UN.json",
+  "url": "https://api.worldbank.org/v2/country/ARG;BOL;BRA;CHL;COL;CRI;DOM;ECU;GTM;HND;MEX;NIC;PAN;PER;PRY;SLV;URY;WLD/indicator/TX.VAL.FUEL.ZS.UN?format=json&date=1980:2024&per_page=20000",
+  "metodo": "GET",
+  "consulta": null,
+  "descargado": "2026-12-09T17:56:33",
+  "sha256": "dcc878da9376b425c8b4e2a03c5948318e34a9a5618c595c13ecaf0cff61003a"
+ },
+ {
+  "archivo": "data/wb_NY.GDP.MKTP.KD.ZG.json",
+  "url": "https://api.worldbank.org/v2/country/ARG;BOL;BRA;CHL;COL;CRI;DOM;ECU;GTM;HND;MEX;NIC;PAN;PER;PRY;SLV;URY;WLD/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=1980:2024&per_page=20000",
+  "metodo": "GET",
+  "consulta": null,
+  "descargado": "2026-12-09T17:56:33",
+  "sha256": "1ec221bae6e966fc3f346e14c60411e10bd3fa67823ff7d0443da4977a3e1131"
+ }
+]

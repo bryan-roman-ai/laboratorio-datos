@@ -79,3 +79,18 @@
       miden condiciones habilitantes.
   literatura: artificial intelligence adoption SMEs Latin America
   fecha: '2026-12-06'
+  informe: https://bryan-roman-ai.github.io/laboratorio-datos/pymes-condiciones-digitales/
+- id: nino-latam-exportaciones
+  estado: hecho
+  titulo: El Niño y las exportaciones, segmentado por país exportador de alimentos
+    o de combustibles
+  pregunta: ¿Los países que dependen de combustibles reaccionan distinto a El Niño
+    que los exportadores de alimentos?
+  receta: enso
+  params:
+    outcome: NE.EXP.GNFS.KD.ZG
+    segment: TX.VAL.FUEL.ZS.UN
+    y0: 1981
+    y1: 2024
+  literatura: El Nino trade exports commodity prices
+  fecha: '2026-12-09'
