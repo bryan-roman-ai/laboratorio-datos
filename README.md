@@ -14,4 +14,4 @@ Bryan Román · Economista (UTPL), Magíster en Transformación Digital (UNIR) �
 
 Aviso: análisis personal con fines educativos; no es asesoría financiera ni opinión de ninguna institución.
 
-¿Necesitas un análisis o un reporte así para tu negocio? [Reportes, flujo de caja y plantillas para pymes](https://bryan-roman-ai.github.io/servicios/)
+¿Quieres aplicar análisis reproducible, automatización o formación en IA en tu empresa? [Consultoría y formación en IA, datos y automatización](https://bryan-roman-ai.github.io/servicios/)

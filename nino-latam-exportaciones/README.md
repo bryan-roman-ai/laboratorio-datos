@@ -59,4 +59,4 @@ Referencias encontradas en Crossref por tema (metadatos reales con DOI; listadas
 
 Para repetirlo: `pip install -r requirements.txt && python codigo/correr.py nino-latam-exportaciones`
 
-¿Necesitas un análisis o un reporte así para tu negocio? [Reportes, flujo de caja y plantillas para pymes](https://bryan-roman-ai.github.io/servicios/)
+¿Quieres aplicar análisis reproducible, automatización o formación en IA en tu empresa? [Consultoría y formación en IA, datos y automatización](https://bryan-roman-ai.github.io/servicios/)
