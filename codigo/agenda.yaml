@@ -94,3 +94,17 @@
     y1: 2024
   literatura: El Nino trade exports commodity prices
   fecha: '2026-12-09'
+  informe: https://bryan-roman-ai.github.io/laboratorio-datos/nino-latam-exportaciones/
+- id: nino-latam-inflacion
+  estado: hecho
+  titulo: El Niño e inflación en América Latina
+  pregunta: ¿Sube la inflación en los años de El Niño fuerte, y más en los países
+    que exportan alimentos?
+  receta: enso
+  params:
+    outcome: FP.CPI.TOTL.ZG
+    segment: TX.VAL.FOOD.ZS.UN
+    y0: 1995
+    y1: 2024
+  literatura: El Nino inflation food prices
+  fecha: '2026-12-23'

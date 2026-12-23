@@ -11,7 +11,8 @@ Bryan Román · Economista (UTPL), Magíster en Transformación Digital (UNIR) �
 - [Huella de carbono, urbanización y consumo en América Latina (modelo STIRPAT)](huella-urbana-generacional/) — ¿Qué pesa más en las emisiones per cápita de la región, la urbanización, el consumo de los hogares o la estructura generacional?
 - [Condiciones para que las pymes de Ecuador usen IA, frente a la región](pymes-condiciones-digitales/) — ¿Cómo está Ecuador en uso de internet, banda ancha, creación de empresas y crédito al sector privado frente a LATAM, EE. UU. y España?
 - [El Niño y las exportaciones, segmentado por país exportador de alimentos o de combustibles](nino-latam-exportaciones/) — ¿Los países que dependen de combustibles reaccionan distinto a El Niño que los exportadores de alimentos?
+- [El Niño e inflación en América Latina](nino-latam-inflacion/) — ¿Sube la inflación en los años de El Niño fuerte, y más en los países que exportan alimentos?
 
 Aviso: análisis personal con fines educativos; no es asesoría financiera ni opinión de ninguna institución.
 
-¿Quieres aplicar análisis reproducible, automatización o formación en IA en tu empresa? [Consultoría y formación en IA, datos y automatización](https://bryan-roman-ai.github.io/servicios/)
+¿Necesitas un análisis o un reporte así para tu negocio? [Reportes, flujo de caja y plantillas para pymes](https://bryan-roman-ai.github.io/servicios/)
