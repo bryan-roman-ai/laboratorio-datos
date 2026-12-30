@@ -1,0 +1,26 @@
+[
+ {
+  "archivo": "data/wb_FX.OWN.TOTL.ZS.json",
+  "url": "https://api.worldbank.org/v2/country/ARG;BOL;BRA;CHL;COL;CRI;DOM;ECU;GTM;HND;MEX;NIC;PAN;PER;PRY;SLV;URY;USA;ESP/indicator/FX.OWN.TOTL.ZS?format=json&date=2011:2024&per_page=20000",
+  "metodo": "GET",
+  "consulta": null,
+  "descargado": "2026-12-30T10:01:04",
+  "sha256": "9f7f6a663d6d76cea2c79cc525541331fb484705c966d4243561824b2d5f2d75"
+ },
+ {
+  "archivo": "data/wb_FX.OWN.TOTL.40.ZS.json",
+  "url": "https://api.worldbank.org/v2/country/ARG;BOL;BRA;CHL;COL;CRI;DOM;ECU;GTM;HND;MEX;NIC;PAN;PER;PRY;SLV;URY;USA;ESP/indicator/FX.OWN.TOTL.40.ZS?format=json&date=2011:2024&per_page=20000",
+  "metodo": "GET",
+  "consulta": null,
+  "descargado": "2026-12-30T10:01:05",
+  "sha256": "f208ab1f6ec83a5c3429659b814bcd24c4f84b325ad6c95575e7c62882596bc8"
+ },
+ {
+  "archivo": "data/wb_FB.CBK.BRCH.P5.json",
+  "url": "https://api.worldbank.org/v2/country/ARG;BOL;BRA;CHL;COL;CRI;DOM;ECU;GTM;HND;MEX;NIC;PAN;PER;PRY;SLV;URY;USA;ESP/indicator/FB.CBK.BRCH.P5?format=json&date=2011:2024&per_page=20000",
+  "metodo": "GET",
+  "consulta": null,
+  "descargado": "2026-12-30T10:01:06",
+  "sha256": "a761ba7ade91ab6741e7ea8790dcda36635fb06b8df2c2517afe45346b68a388"
+ }
+]

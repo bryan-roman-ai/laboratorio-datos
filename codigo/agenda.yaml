@@ -108,3 +108,23 @@
     y1: 2024
   literatura: El Nino inflation food prices
   fecha: '2026-12-23'
+  informe: https://bryan-roman-ai.github.io/laboratorio-datos/nino-latam-inflacion/
+- id: inclusion-financiera
+  estado: hecho
+  titulo: Inclusión financiera, Ecuador frente a la región
+  pregunta: ¿Cuántos adultos tienen cuenta, ahorran o piden prestado formalmente en
+    Ecuador vs LATAM?
+  receta: compare
+  params:
+    indicators:
+    - FX.OWN.TOTL.ZS
+    - FX.OWN.TOTL.40.ZS
+    - FB.CBK.BRCH.P5
+    labels:
+      FX.OWN.TOTL.ZS: adultos con cuenta financiera (%)
+      FX.OWN.TOTL.40.ZS: adultos del 40% más pobre con cuenta (%)
+      FB.CBK.BRCH.P5: sucursales bancarias por 100.000 adultos
+    y0: 2011
+    titulo_grafico: Adultos con cuenta financiera
+  literatura: financial inclusion Latin America Findex
+  fecha: '2026-12-30'

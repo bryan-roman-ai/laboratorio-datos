@@ -1,0 +1,71 @@
+{
+ "hallazgos": [
+  "adultos con cuenta financiera (%): Ecuador 64,51 en 2024 (puesto 9 de 19 países de LATAM, EE. UU. y España; mediana latinoamericana 60,92); en 2011 era 36,74.",
+  "adultos del 40% más pobre con cuenta (%): Ecuador 56,45 en 2024 (puesto 8 de 19 países de LATAM, EE. UU. y España; mediana latinoamericana 45,56); en 2011 era 22,75.",
+  "sucursales bancarias por 100.000 adultos: Ecuador 8,04 en 2024 (puesto 18 de 19 países de LATAM, EE. UU. y España; mediana latinoamericana 11,82); en 2011 era 12,64."
+ ],
+ "checks": [
+  {
+   "nombre": "cobertura FX.OWN.TOTL.ZS",
+   "ok": true,
+   "detalle": "19 países"
+  },
+  {
+   "nombre": "cobertura FX.OWN.TOTL.40.ZS",
+   "ok": true,
+   "detalle": "19 países"
+  },
+  {
+   "nombre": "cobertura FB.CBK.BRCH.P5",
+   "ok": true,
+   "detalle": "19 países"
+  }
+ ],
+ "cifras": {},
+ "metodo": "Último dato disponible por país y primer dato del periodo; ranking descendente.",
+ "limitaciones": [
+  "Años de último dato distintos entre países (se indican)."
+ ],
+ "literatura": [
+  {
+   "titulo": "Analysing financial inclusion strategies in Bangladesh: a Global Findex perspective",
+   "doi": "10.1504/ijepee.2022.121350",
+   "anio": 2022,
+   "revista": "International Journal of Economic Policy in Emerging Economies",
+   "citas": 5,
+   "autores": "Islam"
+  },
+  {
+   "titulo": "La inclusión financiera en negocios artesanales: una mirada desde el Índice Global Findex",
+   "doi": "10.36097/rsan.v1i59.3214",
+   "anio": 2024,
+   "revista": "Revista San Gregorio",
+   "citas": 3,
+   "autores": "Dueñas Espinoza, Alcívar Flores de Valgas"
+  },
+  {
+   "titulo": "Financial Inclusion in Armenia in the Context of \"GLOBAL FINDEX\"",
+   "doi": "10.52174/29538114_2026.1-41",
+   "anio": 2026,
+   "revista": "Economy and society",
+   "citas": 0,
+   "autores": "MAKARYAN, MKRTCHYAN, DALLAKYAN"
+  },
+  {
+   "titulo": "Does Digital Financial Connectivity Translate into Financial Inclusion for Women? Cross-Country Evidence from the Global Findex 2024",
+   "doi": "10.36948/ijfmr.2026.v08i04.83074",
+   "anio": 2026,
+   "revista": "International Journal For Multidisciplinary Research",
+   "citas": 0,
+   "autores": "Prasanth"
+  },
+  {
+   "titulo": "Digital Financial Inclusion and Resilience to Financial Shocks: Evidence for Inclusive Development from Global Findex Microdata in Low- and Middle-Income Economies",
+   "doi": "10.3390/su182412677",
+   "anio": 2026,
+   "revista": "Sustainability",
+   "citas": 0,
+   "autores": "Bzeouich"
+  }
+ ]
+}

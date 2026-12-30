@@ -12,6 +12,7 @@ Bryan Román · Economista (UTPL), Magíster en Transformación Digital (UNIR) �
 - [Condiciones para que las pymes de Ecuador usen IA, frente a la región](pymes-condiciones-digitales/) — ¿Cómo está Ecuador en uso de internet, banda ancha, creación de empresas y crédito al sector privado frente a LATAM, EE. UU. y España?
 - [El Niño y las exportaciones, segmentado por país exportador de alimentos o de combustibles](nino-latam-exportaciones/) — ¿Los países que dependen de combustibles reaccionan distinto a El Niño que los exportadores de alimentos?
 - [El Niño e inflación en América Latina](nino-latam-inflacion/) — ¿Sube la inflación en los años de El Niño fuerte, y más en los países que exportan alimentos?
+- [Inclusión financiera, Ecuador frente a la región](inclusion-financiera/) — ¿Cuántos adultos tienen cuenta, ahorran o piden prestado formalmente en Ecuador vs LATAM?
 
 Aviso: análisis personal con fines educativos; no es asesoría financiera ni opinión de ninguna institución.
 
